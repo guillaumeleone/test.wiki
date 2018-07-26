@@ -20,7 +20,7 @@ public class PublicTransportProvider {
         }
 
         // 4 – Utilisation de Java 8, la fonction .filter()
-        // Au final, le bloc ci-dessus devient inutile
+        // Au final, le bloc ci-dessous devient inutile
         if (journeys != null) {
             List<Journey> result = new ArrayList<>();
             // Renaming de j
